@@ -1,0 +1,9 @@
+/* @config '../../tailwind.config.ts'; */
+@import '../../themes/pg-tailwindcss/theme.css';
+@source '../../_pginfo/used-classes.html';
+@import 'tailwindcss';
+
+@theme {
+  --breakpoint-3xl: 120rem;
+  --color-mint-500: oklch(0.72 0.11 178);
+}
